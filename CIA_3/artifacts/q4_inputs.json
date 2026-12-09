@@ -1,0 +1,73 @@
+{
+ "designated_warning_model": "LSTM-12h",
+ "rule": "Place staff on standby when the designated warning model predicts a surge.",
+ "example_timestamp": "2011-02-08 08:00:00",
+ "actual_count": 243.0,
+ "surge_threshold": 120.30000000000007,
+ "models": {
+  "RNN-12h": {
+   "cutoff": 0.75,
+   "prob_original": 0.9783870577812195,
+   "prob_modified": 0.9732072353363037,
+   "decision_original": "standby",
+   "decision_modified": "standby"
+  },
+  "LSTM-12h": {
+   "cutoff": 0.9,
+   "prob_original": 0.9957586526870728,
+   "prob_modified": 0.9968928098678589,
+   "decision_original": "standby",
+   "decision_modified": "standby"
+  }
+ },
+ "cnn_original_plot": {
+  "cutoff": 0.75,
+  "score": 0.6519743204116821,
+  "decision": "no standby"
+ },
+ "original_12_counts": [
+  88.0,
+  78.0,
+  37.0,
+  25.0,
+  10.0,
+  4.0,
+  2.0,
+  1.0,
+  3.0,
+  2.0,
+  39.0,
+  100.0
+ ],
+ "modified_12_counts": [
+  76.0,
+  59.0,
+  59.0,
+  28.0,
+  13.0,
+  5.0,
+  2.0,
+  1.0,
+  3.0,
+  2.0,
+  39.0,
+  100.0
+ ],
+ "explanations": {
+  "shap": {
+   "G1 hrs 1-4 (oldest)": -0.15400831458585662,
+   "G2 hrs 5-8": 0.7427360669632133,
+   "G3 hrs 9-12 (latest)": 0.270804276059304
+  },
+  "lime": {
+   "G1 hrs 1-4 (oldest)": -0.1848053868341649,
+   "G2 hrs 5-8": 0.7254269674467633,
+   "G3 hrs 9-12 (latest)": 0.29835959295407816
+  },
+  "gradcam_group_means": {
+   "G1": 0.006377774756401777,
+   "G2": 0.2082476168870926,
+   "G3": 0.4002678692340851
+  }
+ }
+}

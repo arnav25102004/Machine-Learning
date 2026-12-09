@@ -1,0 +1,73 @@
+{
+ "test_index": 93,
+ "target_timestamp": "2011-02-08 08:00:00",
+ "actual_count": 243.0,
+ "original_12_counts": [
+  88.0,
+  78.0,
+  37.0,
+  25.0,
+  10.0,
+  4.0,
+  2.0,
+  1.0,
+  3.0,
+  2.0,
+  39.0,
+  100.0
+ ],
+ "retrieved_target_timestamp": "2011-01-20 08:00:00",
+ "retrieved_12_counts": [
+  76.0,
+  59.0,
+  59.0,
+  28.0,
+  13.0,
+  5.0,
+  2.0,
+  1.0,
+  1.0,
+  6.0,
+  35.0,
+  101.0
+ ],
+ "modified_12_counts": [
+  76.0,
+  59.0,
+  59.0,
+  28.0,
+  13.0,
+  5.0,
+  2.0,
+  1.0,
+  3.0,
+  2.0,
+  39.0,
+  100.0
+ ],
+ "cutoffs": {
+  "RNN-12h": 0.75,
+  "LSTM-12h": 0.9
+ },
+ "scores": {
+  "RNN-12h": {
+   "before": 0.9783870577812195,
+   "after": 0.9732072353363037,
+   "cutoff": 0.75,
+   "alert_before": true,
+   "alert_after": true
+  },
+  "LSTM-12h": {
+   "before": 0.9957586526870728,
+   "after": 0.9968928098678589,
+   "cutoff": 0.9,
+   "alert_before": true,
+   "alert_after": true
+  }
+ },
+ "bonus_mean_abs_change": {
+  "RNN-12h": 0.06412331014871597,
+  "LSTM-12h": 0.07969428598880768
+ },
+ "bonus_wilcoxon_p": 0.5716142397352683
+}

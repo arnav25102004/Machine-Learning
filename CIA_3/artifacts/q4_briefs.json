@@ -1,0 +1,7 @@
+{
+ "llm": "openai/gpt-oss-120b",
+ "briefs": {
+  "original": "The LSTM\u201112h model scored 0.9958 on the original sequence, well above its 0.90 alert cutoff. This predicts an imminent surge in bike demand. The CNN plot model did not flag a standby (score 0.6520\u202f<\u202f0.75).  \nACTION: STANDBY",
+  "modified": "The LSTM\u201112h warning model now scores\u202f0.9969, exceeding its 0.90 alert cutoff.  \nThis predicts an upcoming surge in bike demand.  \nThe CNN plot model remains below its 0.75 cutoff (0.6520), indicating no standalone alert.  \nAccording to protocol, the warning model\u2019s prediction mandates staff standby.  \nACTION: STANDBY"
+ }
+}
